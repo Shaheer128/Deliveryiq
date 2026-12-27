@@ -53,3 +53,4 @@ Use `python train.py --test` for the final sealed-test report.
 - Step 4 (TODO 2): compared a baseline and 5 model settings.
 - Step 5 (TODO 3): rejected rows are logged with the failing field and reason.
 - Step 6 (TODO 4): added batch CSV upload with results download.
+- Step 7: completed the model card.
