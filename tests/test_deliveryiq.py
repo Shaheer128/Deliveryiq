@@ -17,7 +17,7 @@ def test_train_and_fresh_predict():
     """Verify train.py saves deliveryiq_v1.joblib and predict.py scores valid rows."""
     scoreboard = train.train_and_save()
     assert train.ARTIFACT_PATH.exists()
-    assert len(scoreboard) == 4
+    assert len(scoreboard) == 6
 
     res = predict.score_order(
         {"distance_km": 6.8, "item_count": 3, "estimated_prep_mins": 11, "is_rainy": 1, "is_peak_hour": 1},
